@@ -26,13 +26,13 @@ DOMAIN-SUFFIX,cloudflareinsights.com,⚡ 自动选择
 DOMAIN-SUFFIX,ckey.run,⚡ 自动选择
 DOMAIN-SUFFIX,linux.do,🚀 节点选择
 
-# ===== WhatsApp：香港 =====
-DOMAIN-SUFFIX,whatsapp.com,🇭🇰 香港
-DOMAIN-SUFFIX,whatsapp.net,🇭🇰 香港
-DOMAIN-SUFFIX,whatsapp.biz,🇭🇰 香港
-DOMAIN-SUFFIX,whatsappbrand.com,🇭🇰 香港
-DOMAIN-SUFFIX,wa.me,🇭🇰 香港
-DOMAIN-KEYWORD,whatsapp,🇭🇰 香港
+# ===== WhatsApp：新加坡 =====
+DOMAIN-SUFFIX,whatsapp.com,🇸🇬 新加坡
+DOMAIN-SUFFIX,whatsapp.net,🇸🇬 新加坡
+DOMAIN-SUFFIX,whatsapp.biz,🇸🇬 新加坡
+DOMAIN-SUFFIX,whatsappbrand.com,🇸🇬 新加坡
+DOMAIN-SUFFIX,wa.me,🇸🇬 新加坡
+DOMAIN-KEYWORD,whatsapp,🇸🇬 新加坡
 
 # ===== 推特 / X：谷歌服务 =====
 DOMAIN-SUFFIX,ads-twitter.com,🔍 谷歌服务
