@@ -5,7 +5,7 @@
 # 策略组名必须与主配置一致:
 #   🚀 节点选择 / ⚡ 自动选择 / 🛑 广告拦截 / 🤖 AI 服务 / 📹 油管视频 / 🔍 谷歌服务
 #   Ⓜ️ 微软服务 / 🍏 苹果服务 / 📲 电报消息 / 🐱 代码托管 / 🌍 非中国 / 🐟 漏网之鱼
-#   🇹🇼 台湾 / 🇺🇸 美国 / 🇭🇰 香港 / 🇸🇬 新加坡 / 🏠 私有网络 / 🔒 国内服务
+#   🇹🇼 台湾 / 🇺🇸 美国 / 🇭🇰 香港 / 🇸🇬 新加坡 / 🇭🇰 香港优先 / 🏠 私有网络 / 🔒 国内服务
 #
 # 映射说明(旧模板组名 → 当前组名):
 #   Google→🔍 谷歌服务  Proxy→🚀 节点选择  Netflix→🚀 节点选择
@@ -26,13 +26,13 @@ DOMAIN-SUFFIX,cloudflareinsights.com,⚡ 自动选择
 DOMAIN-SUFFIX,ckey.run,⚡ 自动选择
 DOMAIN-SUFFIX,linux.do,🚀 节点选择
 
-# ===== WhatsApp：新加坡 =====
-DOMAIN-SUFFIX,whatsapp.com,🇸🇬 新加坡
-DOMAIN-SUFFIX,whatsapp.net,🇸🇬 新加坡
-DOMAIN-SUFFIX,whatsapp.biz,🇸🇬 新加坡
-DOMAIN-SUFFIX,whatsappbrand.com,🇸🇬 新加坡
-DOMAIN-SUFFIX,wa.me,🇸🇬 新加坡
-DOMAIN-KEYWORD,whatsapp,🇸🇬 新加坡
+# ===== WhatsApp：香港优先，新加坡兜底 =====
+DOMAIN-SUFFIX,whatsapp.com,🇭🇰 香港优先
+DOMAIN-SUFFIX,whatsapp.net,🇭🇰 香港优先
+DOMAIN-SUFFIX,whatsapp.biz,🇭🇰 香港优先
+DOMAIN-SUFFIX,whatsappbrand.com,🇭🇰 香港优先
+DOMAIN-SUFFIX,wa.me,🇭🇰 香港优先
+DOMAIN-KEYWORD,whatsapp,🇭🇰 香港优先
 
 # ===== 推特 / X：谷歌服务 =====
 DOMAIN-SUFFIX,ads-twitter.com,🔍 谷歌服务
