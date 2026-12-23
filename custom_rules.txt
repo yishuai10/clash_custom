@@ -20,7 +20,7 @@ DOMAIN-SUFFIX,splunkcloud.com,🚀 节点选择
 DOMAIN-SUFFIX,notion.site,🚀 节点选择
 DOMAIN-SUFFIX,v2rayssr.com,🚀 节点选择
 DOMAIN-SUFFIX,greasyfork.org,🚀 节点选择
-DOMAIN-SUFFIX,cloudflare.com,⚡ 自动选择
+DOMAIN-SUFFIX,cloudflare.com,🚀 节点选择
 DOMAIN-SUFFIX,ldstatic.com,⚡ 自动选择
 DOMAIN-SUFFIX,cloudflareinsights.com,⚡ 自动选择
 DOMAIN-SUFFIX,ckey.run,⚡ 自动选择
@@ -140,6 +140,12 @@ DOMAIN-SUFFIX,osodm.com,⚡ 自动选择
 DOMAIN-SUFFIX,ldcstore.com,⚡ 自动选择
 DOMAIN-SUFFIX,qzz.io,⚡ 自动选择
 DOMAIN-SUFFIX,a-j.app,⚡ 自动选择
+DOMAIN-SUFFIX,qlulu.top,DIRECT
+DOMAIN-SUFFIX,unboai.xyz,DIRECT
+DOMAIN-SUFFIX,smjc2.com,🚀 节点选择
+DOMAIN-SUFFIX,smtp2go.com,🚀 节点选择
+DOMAIN-SUFFIX,md5host.com,🚀 节点选择
+DOMAIN-SUFFIX,wpk.com,🚀 节点选择
 
 # ===== 关键词兜底 =====
 DOMAIN-KEYWORD,google,🔍 谷歌服务
